@@ -1,0 +1,42 @@
+# Sustitución hacia alquileres de corta estancia y asequibilidad del arriendo residencial en el municipio de Medellín, 2023–2024
+
+**Autores:** Juan Manuel Giraldo, Juan P. Mesa y Yuber Londoño  
+**Institución:** Facultad de Ciencias Económicas, Universidad de Antioquia  
+**Curso:** Microeconomía II (Categoría II — Feria de Microeconomía)  
+**Periodo base de análisis:** 2023–2024 (con contexto estadístico 2021–2024)
+
+---
+
+## Estructura del repositorio
+
+```text
+.
+├── README.md
+├── AGENTS.md
+├── 01_reglas_y_recursos_auxiliares/
+├── 02_fuentes_primarias/
+│   ├── normativa/
+│   ├── reportes_verificados/
+│   └── literatura_indexada/
+├── 03_datos_y_calculos/
+│   ├── series_dane_banrep/
+│   ├── libro_maestro_calculo/
+│   ├── scripts/
+│   └── guia_definitiva_datos_y_sheets.md
+├── 04_documento_academico/
+│   ├── documento_final/
+│   └── referencias_apa7/
+└── 05_poster_y_visuales/
+    ├── vectores_svg/
+    └── graficas_poster/
+```
+
+## Descripción de directorios
+
+- `01_reglas_y_recursos_auxiliares/`: términos de referencia de la Feria de Microeconomía, guía de póster y material metodológico auxiliar (uso interno; no citable en el documento académico).
+- `02_fuentes_primarias/`: normativa vigente (`Ley 820 de 2003`, `Ley 675 de 2001`, `Ley 2068 de 2020`, `CGP Art. 384`, `Acuerdo 48 de 2014`), reportes verificados de entidades oficiales y gremios, y literatura académica indexada con sus transcripciones.
+- `03_datos_y_calculos/`: series limpias de DANE y Banco de la República en CSV, libro maestro de cálculo en Excel, scripts de procesamiento y guía de variables ([guia_definitiva_datos_y_sheets.md](./03_datos_y_calculos/guia_definitiva_datos_y_sheets.md)).
+- `04_documento_academico/`: entregables académicos finales limpios y bibliografía en formato APA 7.
+- `05_poster_y_visuales/`: gráficas exportadas y recursos visuales para el póster académico y la sustentación.
+
+Las reglas operativas, de citación, manejo de contradicciones entre fuentes y control de calidad se encuentran documentadas en [AGENTS.md](./AGENTS.md).

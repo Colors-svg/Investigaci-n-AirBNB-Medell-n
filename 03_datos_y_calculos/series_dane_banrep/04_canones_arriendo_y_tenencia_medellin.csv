@@ -1,0 +1,53 @@
+﻿Periodo,Zona_Comuna,Estrato_Segmento,Indicador,Valor,Unidad,Tipo_Dato,Fuente
+2024,El Poblado,Estrato 5,Canon promedio por m2,41800.0,COP/m2,Mercado inmobiliario,"La Lonja (2024, p. 7)"
+2024,El Poblado,Estrato 6,Canon promedio por m2,44900.0,COP/m2,Mercado inmobiliario,"La Lonja (2024, p. 7)"
+2024,Envigado,Estrato 5,Canon promedio por m2,36600.0,COP/m2,Mercado inmobiliario,"La Lonja (2024, p. 7)"
+2024,Envigado,Estrato 6,Canon promedio por m2,43100.0,COP/m2,Mercado inmobiliario,"La Lonja (2024, p. 7)"
+2024,Belén,Estrato 4,Canon promedio por m2,34600.0,COP/m2,Mercado inmobiliario,"La Lonja (2024, p. 7)"
+2024,Belén,Estrato 5,Canon promedio por m2,37100.0,COP/m2,Mercado inmobiliario,"La Lonja (2024, p. 7)"
+2024,Laureles-Estadio,Estrato 5,Canon promedio por m2,34300.0,COP/m2,Mercado inmobiliario,"La Lonja (2024, p. 7)"
+2024,Sabaneta,Estrato 4,Canon promedio por m2,34400.0,COP/m2,Mercado inmobiliario,"La Lonja (2024, p. 7)"
+2024,Boston,Estrato 4,Canon promedio por m2,33600.0,COP/m2,Mercado inmobiliario,"La Lonja (2024, p. 7)"
+2024,Occidente,Estrato 4,Canon promedio por m2,31900.0,COP/m2,Mercado inmobiliario,"La Lonja (2024, p. 7)"
+2024,Occidente,Estrato 5,Canon promedio por m2,32400.0,COP/m2,Mercado inmobiliario,"La Lonja (2024, p. 7)"
+2024,La América,Estrato 4,Canon promedio por m2,29800.0,COP/m2,Mercado inmobiliario,"La Lonja (2024, p. 7)"
+2024,La América,Estrato 5,Canon promedio por m2,31900.0,COP/m2,Mercado inmobiliario,"La Lonja (2024, p. 7)"
+2024,Bello,Estrato 4,Canon promedio por m2,27100.0,COP/m2,Mercado inmobiliario,"La Lonja (2024, p. 7)"
+2023-05,Medellín,Apartaestudio,Canon promedio por m2,35000.0,COP/m2,Oferta mercado,La República (2 may 2023)
+2023-05,Medellín,Apartamento >100 m2,Canon promedio por m2,26000.0,COP/m2,Oferta mercado,La República (2 may 2023)
+2019,Valle de Aburrá,Vivienda,Crecimiento anual canon,11.4,% anual,Mercado inmobiliario,"La Lonja (2024, p. 9)"
+2020,Valle de Aburrá,Vivienda,Crecimiento anual canon,10.1,% anual,Mercado inmobiliario,"La Lonja (2024, p. 9)"
+2021,Valle de Aburrá,Vivienda,Crecimiento anual canon,10.5,% anual,Mercado inmobiliario,"La Lonja (2024, p. 9)"
+2022,Valle de Aburrá,Vivienda,Crecimiento anual canon,21.0,% anual,Mercado inmobiliario,"La Lonja (2024, p. 9)"
+2023,Valle de Aburrá,Vivienda,Crecimiento anual canon,27.0,% anual,Mercado inmobiliario,"La Lonja (2024, p. 9)"
+2024 (parcial),Valle de Aburrá,Vivienda,Crecimiento anual canon,6.3,% anual,Mercado inmobiliario,"La Lonja (2024, p. 9)"
+2021,Colombia / Medellín,Contratos vigentes,Tope legal Ley 820 (IPC año previo),1.61,% anual,Regulación,Ley 820 / DANE
+2022,Colombia / Medellín,Contratos vigentes,Tope legal Ley 820 (IPC año previo),5.62,% anual,Regulación,Fedelonjas / Ley 820
+2023,Colombia / Medellín,Contratos vigentes,Tope legal Ley 820 (IPC año previo),13.12,% anual,Regulación,Fedelonjas / La República (2023)
+2024,Colombia / Medellín,Contratos vigentes,Tope legal Ley 820 (IPC año previo),9.28,% anual,Regulación,Fedelonjas / Ley 820
+2023-05,Guayabal,Apartamentos,Variación anual canon,42.7,% anual,Oferta mercado,La República / Consejo Inmobiliario (2023)
+2023-05,La América,Apartamentos,Variación anual canon,23.31,% anual,Oferta mercado,La República / Consejo Inmobiliario (2023)
+2023-05,El Poblado,Apartamentos,Variación anual canon,23.29,% anual,Oferta mercado,La República / Consejo Inmobiliario (2023)
+2023-05,San Cristóbal,Apartamentos,Variación anual canon,23.2,% anual,Oferta mercado,La República / Consejo Inmobiliario (2023)
+2023-05,Aranjuez,Apartamentos,Variación anual canon,21.0,% anual,Oferta mercado,La República / Consejo Inmobiliario (2023)
+2023-05,Aranjuez,Casas,Variación anual canon,36.1,% anual,Oferta mercado,La República / Consejo Inmobiliario (2023)
+2023-05,Belén,Casas,Variación anual canon,27.88,% anual,Oferta mercado,La República / Consejo Inmobiliario (2023)
+2023-05,El Poblado,Casas,Variación anual canon,23.7,% anual,Oferta mercado,La República / Consejo Inmobiliario (2023)
+2023-05,La América,Casas,Variación anual canon,14.62,% anual,Oferta mercado,La República / Consejo Inmobiliario (2023)
+2023-05,Castilla,Casas,Variación anual canon,10.67,% anual,Oferta mercado,La República / Consejo Inmobiliario (2023)
+2004,Medellín,Total hogares,Hogares en arriendo o subarriendo,34.0,% hogares,Encuesta ECV,"Medellín Cómo Vamos (2025, p. 27)"
+2012,Medellín,Total hogares,Hogares en arriendo o subarriendo,35.0,% hogares,Encuesta ECV,"Medellín Cómo Vamos (2025, p. 27)"
+2018,Medellín,Total hogares,Hogares en arriendo o subarriendo,36.0,% hogares,Encuesta ECV,"Medellín Cómo Vamos (2025, p. 27)"
+2024,Medellín,Total hogares,Hogares en arriendo o subarriendo,44.0,% hogares,Encuesta ECV,"Medellín Cómo Vamos (2025, p. 27)"
+2024,Santa Elena,Corregimiento,Hogares en arriendo o subarriendo,58.0,% hogares,Encuesta ECV,"Medellín Cómo Vamos (2025, p. 27)"
+2024,Manrique,Comuna 3,Hogares en arriendo o subarriendo,51.0,% hogares,Encuesta ECV,"Medellín Cómo Vamos (2025, p. 27)"
+2024,La Candelaria,Comuna 10,Hogares en arriendo o subarriendo,50.0,% hogares,Encuesta ECV,"Medellín Cómo Vamos (2025, p. 27)"
+2024,Buenos Aires,Comuna 9,Hogares en arriendo o subarriendo,47.0,% hogares,Encuesta ECV,"Medellín Cómo Vamos (2025, p. 27)"
+2024,Villa Hermosa,Comuna 8,Hogares en arriendo o subarriendo,47.0,% hogares,Encuesta ECV,"Medellín Cómo Vamos (2025, p. 27)"
+2024,El Poblado,Comuna 14,Hogares en arriendo o subarriendo,26.0,% hogares,Encuesta ECV,"Medellín Cómo Vamos (2025, p. 27)"
+2024,Medellín,Residencial,Viviendas en arriendo,311214.0,Viviendas,Censo/Mercado,"La Lonja (2024, p. 6)"
+2024,Bello,Residencial,Viviendas en arriendo,57071.0,Viviendas,Censo/Mercado,"La Lonja (2024, p. 6)"
+2024,Itagüí,Residencial,Viviendas en arriendo,42702.0,Viviendas,Censo/Mercado,"La Lonja (2024, p. 6)"
+2024,Envigado,Residencial,Viviendas en arriendo,27243.0,Viviendas,Censo/Mercado,"La Lonja (2024, p. 6)"
+2024,Sabaneta,Residencial,Viviendas en arriendo,13824.0,Viviendas,Censo/Mercado,"La Lonja (2024, p. 6)"
+2024,Valle de Aburrá,Residencial total,Viviendas en arriendo,491698.0,Viviendas,Censo/Mercado,"La Lonja (2024, p. 6)"
