@@ -242,7 +242,8 @@ df5 <- dane_df %>%
   )
 
 g5 <- ggplot(df5, aes(x = Fecha, y = var, color = ciudad, linetype = ciudad)) +
-  geom_line(linewidth = 1.1) +
+  geom_line(linewidth = 1.3, alpha = 0.55) +
+  geom_point(size = 1.4, alpha = 0.55) +
   geom_vline(xintercept = as.Date("2023-01-01"), linetype = "dotted", color = "#64748B", linewidth = 0.8) +
   annotate("text", x = as.Date("2023-01-15"), y = 11.4,
            label = "Periodo base (2023–2024)", hjust = 0, color = "#475569", size = 3.1, fontface = "bold") +
