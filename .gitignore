@@ -35,5 +35,6 @@ __pycache__/
 .venv/
 venv/
 
-# Respaldo local de descarte (no sincronizar en GitHub)
+# Respaldo local de descarte y paquetes zip (no sincronizar en GitHub)
 _descarte_revision/
+*.zip
