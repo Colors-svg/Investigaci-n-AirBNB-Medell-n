@@ -1,0 +1,76 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<svg xmlns='http://www.w3.org/2000/svg' xmlns:xlink='http://www.w3.org/1999/xlink' width='540.00pt' height='331.20pt' viewBox='0 0 540.00 331.20'>
+<g class='svglite'>
+<defs>
+  <style type='text/css'><![CDATA[
+    .svglite line, .svglite polyline, .svglite polygon, .svglite path, .svglite rect, .svglite circle {
+      fill: none;
+      stroke: #000000;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      stroke-miterlimit: 10.00;
+    }
+    .svglite text {
+      white-space: pre;
+    }
+    .svglite g.glyphgroup path {
+      fill: inherit;
+      stroke: none;
+    }
+  ]]></style>
+</defs>
+<rect width='100%' height='100%' style='stroke: none; fill: #FFFFFF;'/>
+<defs>
+  <clipPath id='cpMC4wMHw1NDAuMDB8MC4wMHwzMzEuMjA='>
+    <rect x='0.00' y='0.00' width='540.00' height='331.20' />
+  </clipPath>
+</defs>
+<g clip-path='url(#cpMC4wMHw1NDAuMDB8MC4wMHwzMzEuMjA=)'>
+<rect x='0.00' y='0.000000000000057' width='540.00' height='331.20' style='stroke-width: 1.16; stroke: none; fill: #FFFFFF;' />
+</g>
+<defs>
+  <clipPath id='cpMTA0LjA2fDUzNC4wMnw4MC40NHwyODIuOTk='>
+    <rect x='104.06' y='80.44' width='429.96' height='202.56' />
+  </clipPath>
+</defs>
+<g clip-path='url(#cpMTA0LjA2fDUzNC4wMnw4MC40NHwyODIuOTk=)'>
+<polyline points='104.06,259.62 534.02,259.62 ' style='stroke-width: 1.16; stroke: #EBEBEB; stroke-linecap: butt;' />
+<polyline points='104.06,220.67 534.02,220.67 ' style='stroke-width: 1.16; stroke: #EBEBEB; stroke-linecap: butt;' />
+<polyline points='104.06,181.71 534.02,181.71 ' style='stroke-width: 1.16; stroke: #EBEBEB; stroke-linecap: butt;' />
+<polyline points='104.06,142.76 534.02,142.76 ' style='stroke-width: 1.16; stroke: #EBEBEB; stroke-linecap: butt;' />
+<polyline points='104.06,103.81 534.02,103.81 ' style='stroke-width: 1.16; stroke: #EBEBEB; stroke-linecap: butt;' />
+<polyline points='123.60,282.99 123.60,80.44 ' style='stroke-width: 1.16; stroke: #EBEBEB; stroke-linecap: butt;' />
+<polyline points='268.37,282.99 268.37,80.44 ' style='stroke-width: 1.16; stroke: #EBEBEB; stroke-linecap: butt;' />
+<polyline points='413.14,282.99 413.14,80.44 ' style='stroke-width: 1.16; stroke: #EBEBEB; stroke-linecap: butt;' />
+<rect x='123.60' y='131.07' width='196.67' height='23.37' style='stroke-width: 1.49; stroke: #069A7E; stroke-linecap: butt; stroke-linejoin: miter; fill: #069A7E; fill-opacity: 0.55;' />
+<rect x='123.60' y='92.12' width='211.25' height='23.37' style='stroke-width: 1.49; stroke: #069A7E; stroke-linecap: butt; stroke-linejoin: miter; fill: #069A7E; fill-opacity: 0.55;' />
+<rect x='123.60' y='170.03' width='162.79' height='23.37' style='stroke-width: 1.49; stroke: #069A7E; stroke-linecap: butt; stroke-linejoin: miter; fill: #069A7E; fill-opacity: 0.55;' />
+<rect x='123.60' y='208.98' width='161.38' height='23.37' style='stroke-width: 1.49; stroke: #069A7E; stroke-linecap: butt; stroke-linejoin: miter; fill: #069A7E; fill-opacity: 0.55;' />
+<rect x='123.60' y='247.93' width='140.21' height='23.37' style='stroke-width: 1.49; stroke: #069A7E; stroke-linecap: butt; stroke-linejoin: miter; fill: #069A7E; fill-opacity: 0.55;' />
+<line x1='454.76' y1='282.99' x2='454.76' y2='80.44' style='stroke-width: 2.35; stroke: #532D87; stroke-dasharray: 12.52,12.52; stroke-linecap: butt;' />
+<text x='447.89' y='248.53' text-anchor='end' style='font-size: 9.10px; font-weight: bold;fill: #532D87; font-family: "Arial";' textLength='109.88px' lengthAdjust='spacingAndGlyphs'>Ref. ingreso bruto Airbnb</text>
+<text x='447.89' y='261.64' text-anchor='end' style='font-size: 9.10px; font-weight: bold;fill: #532D87; font-family: "Arial";' textLength='99.14px' lengthAdjust='spacingAndGlyphs'>Medellín: $4,58 M/mes*</text>
+<text x='326.56' y='146.22' style='font-size: 9.67px; font-weight: bold;fill: #1E293B; font-family: "Arial";' textLength='62.88px' lengthAdjust='spacingAndGlyphs'>$2.72M  (1.7x)</text>
+<text x='341.14' y='107.27' style='font-size: 9.67px; font-weight: bold;fill: #1E293B; font-family: "Arial";' textLength='62.88px' lengthAdjust='spacingAndGlyphs'>$2.92M  (1.6x)</text>
+<text x='291.88' y='185.18' style='font-size: 9.67px; font-weight: bold;fill: #1E293B; font-family: "Arial";' textLength='54.81px' lengthAdjust='spacingAndGlyphs'>$2.25M  (2x)</text>
+<text x='291.27' y='224.13' style='font-size: 9.67px; font-weight: bold;fill: #1E293B; font-family: "Arial";' textLength='62.88px' lengthAdjust='spacingAndGlyphs'>$2.23M  (2.1x)</text>
+<text x='270.10' y='263.08' style='font-size: 9.67px; font-weight: bold;fill: #1E293B; font-family: "Arial";' textLength='62.88px' lengthAdjust='spacingAndGlyphs'>$1.94M  (2.4x)</text>
+</g>
+<g clip-path='url(#cpMC4wMHw1NDAuMDB8MC4wMHwzMzEuMjA=)'>
+<text x='98.68' y='263.05' text-anchor='end' style='font-size: 9.60px;fill: #4D4D4D; font-family: "Arial";' textLength='68.73px' lengthAdjust='spacingAndGlyphs'>La América (E4)</text>
+<text x='98.68' y='224.10' text-anchor='end' style='font-size: 9.60px;fill: #4D4D4D; font-family: "Arial";' textLength='92.70px' lengthAdjust='spacingAndGlyphs'>Laureles-Estadio (E5)</text>
+<text x='98.68' y='185.15' text-anchor='end' style='font-size: 9.60px;fill: #4D4D4D; font-family: "Arial";' textLength='45.30px' lengthAdjust='spacingAndGlyphs'>Belén (E4)</text>
+<text x='98.68' y='146.19' text-anchor='end' style='font-size: 9.60px;fill: #4D4D4D; font-family: "Arial";' textLength='67.16px' lengthAdjust='spacingAndGlyphs'>El Poblado (E5)</text>
+<text x='98.68' y='107.24' text-anchor='end' style='font-size: 9.60px;fill: #4D4D4D; font-family: "Arial";' textLength='67.16px' lengthAdjust='spacingAndGlyphs'>El Poblado (E6)</text>
+<text x='123.60' y='295.24' text-anchor='middle' style='font-size: 9.60px;fill: #4D4D4D; font-family: "Arial";' textLength='18.64px' lengthAdjust='spacingAndGlyphs'>$0M</text>
+<text x='268.37' y='295.24' text-anchor='middle' style='font-size: 9.60px;fill: #4D4D4D; font-family: "Arial";' textLength='18.64px' lengthAdjust='spacingAndGlyphs'>$2M</text>
+<text x='413.14' y='295.24' text-anchor='middle' style='font-size: 9.60px;fill: #4D4D4D; font-family: "Arial";' textLength='18.64px' lengthAdjust='spacingAndGlyphs'>$4M</text>
+<text x='319.04' y='308.84' text-anchor='middle' style='font-size: 12.00px; font-family: "Arial";' textLength='128.48px' lengthAdjust='spacingAndGlyphs'>Millones de COP al mes</text>
+<rect x='218.64' y='46.21' width='15.30' height='15.30' style='stroke-width: 1.49; stroke: #069A7E; stroke-linecap: butt; stroke-linejoin: miter; fill: #069A7E; fill-opacity: 0.55;' />
+<text x='240.90' y='57.30' style='font-size: 9.60px; font-family: "Arial";' textLength='179.53px' lengthAdjust='spacingAndGlyphs'>Arriendo tradicional 65 m² (La Lonja 2024)</text>
+<text x='104.06' y='31.16' style='font-size: 10.00px;fill: #475569; font-family: "Arial";' textLength='359.14px' lengthAdjust='spacingAndGlyphs'>Canon mensual estimado (apto. 65 m²) frente al ingreso bruto mensual en Airbnb</text>
+<text x='104.06' y='15.29' style='font-size: 13.00px; font-weight: bold;fill: #026937; font-family: "Arial";' textLength='385.03px' lengthAdjust='spacingAndGlyphs'>3. Incentivo de sustitución: arriendo tradicional vs. renta corta</text>
+<text x='104.06' y='323.43' style='font-size: 8.50px;fill: #64748B; font-family: "Arial";' textLength='404.69px' lengthAdjust='spacingAndGlyphs'>Fuentes: La Lonja (2024) y Camacol Informe 124 / AirDNA (*corte oct-2025, ingreso bruto antes de gastos).</text>
+</g>
+</g>
+</svg>
