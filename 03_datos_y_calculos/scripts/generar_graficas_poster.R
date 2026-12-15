@@ -228,11 +228,51 @@ g4 <- ggplot(df4, aes(x = alza, y = barrio, fill = tipo)) +
   tema_poster
 
 # ==============================================================================
+# GRÁFICA 5: IPC Alojamiento (Div. 04) Medellín vs. Bogotá y Nacional (2021–2024)
+# ==============================================================================
+df5 <- dane_df %>%
+  filter(
+    Indicador == "IPC_Div_Alojamiento_VarAnual",
+    Ciudad %in% c("Medellín", "Bogotá, D.C.", "Total Nacional")
+  ) %>%
+  transmute(
+    Fecha  = Fecha,
+    ciudad = factor(Ciudad, levels = c("Medellín", "Bogotá, D.C.", "Total Nacional")),
+    var    = as.numeric(Valor)
+  )
+
+g5 <- ggplot(df5, aes(x = Fecha, y = var, color = ciudad, linetype = ciudad)) +
+  geom_line(linewidth = 1.1) +
+  geom_vline(xintercept = as.Date("2023-01-01"), linetype = "dotted", color = "#64748B", linewidth = 0.8) +
+  annotate("text", x = as.Date("2023-01-15"), y = 11.4,
+           label = "Periodo base (2023–2024)", hjust = 0, color = "#475569", size = 3.1, fontface = "bold") +
+  scale_color_manual(values = c(
+    "Medellín"       = udea_verde_osc,
+    "Bogotá, D.C."   = udea_azul,
+    "Total Nacional" = "#64748B"
+  )) +
+  scale_linetype_manual(values = c(
+    "Medellín"       = "solid",
+    "Bogotá, D.C."   = "solid",
+    "Total Nacional" = "dashed"
+  )) +
+  scale_x_date(date_breaks = "6 months", date_labels = "%b\n%Y") +
+  scale_y_continuous(limits = c(0, 12), labels = function(x) paste0(x, "%")) +
+  labs(
+    title    = "5. IPC División 04 (Alojamiento): Medellín vs. Bogotá y Nacional",
+    subtitle = "Variación anual mensualizada (2021–2024, 47 observaciones disponibles)",
+    x = NULL, y = "Variación anual (%)", color = NULL, linetype = NULL,
+    caption  = "Fuente: DANE (Anexo IPC por ciudades, División 04 Alojamiento, agua, electricidad, gas y otros combustibles)."
+  ) +
+  tema_poster
+
+# ==============================================================================
 # EXPORTAR EN SVG VECTORIAL EN 05_poster_y_visuales/graficas_poster/
 # ==============================================================================
 ggsave(file.path(out_dir, "grafica_1_brecha_fisher.svg"),  g1, width = 7.5, height = 4.6)
 ggsave(file.path(out_dir, "grafica_2_elic_tasa_real.svg"), g2, width = 7.5, height = 4.6)
 ggsave(file.path(out_dir, "grafica_3_prima_arbitraje.svg"), g3, width = 7.5, height = 4.6)
 ggsave(file.path(out_dir, "grafica_4_derrame_rawls.svg"),  g4, width = 7.5, height = 4.6)
+ggsave(file.path(out_dir, "grafica_5_ipc_alojamiento.svg"), g5, width = 7.5, height = 4.6)
 
 message("Gráficas SVG generadas correctamente en: ", normalizePath(out_dir))

@@ -1,0 +1,92 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<svg xmlns='http://www.w3.org/2000/svg' xmlns:xlink='http://www.w3.org/1999/xlink' width='540.00pt' height='331.20pt' viewBox='0 0 540.00 331.20'>
+<g class='svglite'>
+<defs>
+  <style type='text/css'><![CDATA[
+    .svglite line, .svglite polyline, .svglite polygon, .svglite path, .svglite rect, .svglite circle {
+      fill: none;
+      stroke: #000000;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      stroke-miterlimit: 10.00;
+    }
+    .svglite text {
+      white-space: pre;
+    }
+    .svglite g.glyphgroup path {
+      fill: inherit;
+      stroke: none;
+    }
+  ]]></style>
+</defs>
+<rect width='100%' height='100%' style='stroke: none; fill: #FFFFFF;'/>
+<defs>
+  <clipPath id='cpMC4wMHw1NDAuMDB8MC4wMHwzMzEuMjA='>
+    <rect x='0.00' y='0.00' width='540.00' height='331.20' />
+  </clipPath>
+</defs>
+<g clip-path='url(#cpMC4wMHw1NDAuMDB8MC4wMHwzMzEuMjA=)'>
+<rect x='-0.000000000000064' y='0.000000000000057' width='540.00' height='331.20' style='stroke-width: 1.16; stroke: none; fill: #FFFFFF;' />
+</g>
+<defs>
+  <clipPath id='cpNTIuNjV8NTM0LjAyfDgwLjQ0fDI4Ni43Mw=='>
+    <rect x='52.65' y='80.44' width='481.37' height='206.29' />
+  </clipPath>
+</defs>
+<g clip-path='url(#cpNTIuNjV8NTM0LjAyfDgwLjQ0fDI4Ni43Mw==)'>
+<polyline points='52.65,277.35 534.02,277.35 ' style='stroke-width: 1.16; stroke: #EBEBEB; stroke-linecap: butt;' />
+<polyline points='52.65,238.28 534.02,238.28 ' style='stroke-width: 1.16; stroke: #EBEBEB; stroke-linecap: butt;' />
+<polyline points='52.65,199.21 534.02,199.21 ' style='stroke-width: 1.16; stroke: #EBEBEB; stroke-linecap: butt;' />
+<polyline points='52.65,160.14 534.02,160.14 ' style='stroke-width: 1.16; stroke: #EBEBEB; stroke-linecap: butt;' />
+<polyline points='52.65,121.07 534.02,121.07 ' style='stroke-width: 1.16; stroke: #EBEBEB; stroke-linecap: butt;' />
+<polyline points='52.65,82.00 534.02,82.00 ' style='stroke-width: 1.16; stroke: #EBEBEB; stroke-linecap: butt;' />
+<polyline points='102.07,286.73 102.07,80.44 ' style='stroke-width: 1.16; stroke: #EBEBEB; stroke-linecap: butt;' />
+<polyline points='158.07,286.73 158.07,80.44 ' style='stroke-width: 1.16; stroke: #EBEBEB; stroke-linecap: butt;' />
+<polyline points='213.77,286.73 213.77,80.44 ' style='stroke-width: 1.16; stroke: #EBEBEB; stroke-linecap: butt;' />
+<polyline points='269.77,286.73 269.77,80.44 ' style='stroke-width: 1.16; stroke: #EBEBEB; stroke-linecap: butt;' />
+<polyline points='325.47,286.73 325.47,80.44 ' style='stroke-width: 1.16; stroke: #EBEBEB; stroke-linecap: butt;' />
+<polyline points='381.47,286.73 381.47,80.44 ' style='stroke-width: 1.16; stroke: #EBEBEB; stroke-linecap: butt;' />
+<polyline points='437.47,286.73 437.47,80.44 ' style='stroke-width: 1.16; stroke: #EBEBEB; stroke-linecap: butt;' />
+<polyline points='493.47,286.73 493.47,80.44 ' style='stroke-width: 1.16; stroke: #EBEBEB; stroke-linecap: butt;' />
+<polyline points='74.53,231.72 84.02,228.59 92.59,221.40 102.07,225.93 111.25,218.28 120.74,215.46 129.92,201.55 139.41,207.81 148.89,200.62 158.07,199.68 167.56,196.40 176.74,203.43 186.23,199.68 195.72,193.27 204.28,184.68 213.77,184.36 222.95,175.45 232.44,171.39 241.62,169.83 251.11,159.67 260.59,161.70 279.26,155.76 288.44,161.86 297.93,162.17 307.41,157.33 315.98,161.70 325.47,150.76 334.65,139.04 344.14,134.82 353.32,130.76 362.80,141.54 372.29,141.85 381.47,149.20 390.96,135.76 400.14,124.66 409.62,107.16 419.11,110.44 427.99,106.38 437.47,119.51 446.65,131.23 456.14,125.13 465.32,122.94 474.81,142.32 484.29,141.54 493.47,140.29 502.96,151.86 512.14,155.61 ' style='stroke-width: 2.35; stroke: #026937; stroke-linecap: butt;' />
+<polyline points='74.53,257.97 84.02,262.97 92.59,254.53 102.07,258.28 111.25,250.63 120.74,233.44 129.92,226.09 139.41,222.81 148.89,237.66 158.07,229.53 167.56,227.18 176.74,227.81 186.23,220.62 195.72,217.65 204.28,227.18 213.77,213.74 222.95,202.80 232.44,192.80 241.62,194.68 251.11,189.52 260.59,186.08 279.26,185.30 288.44,179.52 297.93,180.14 307.41,175.30 315.98,160.45 325.47,156.70 334.65,155.14 344.14,155.14 353.32,148.57 362.80,144.04 372.29,145.14 381.47,147.17 390.96,142.64 400.14,133.10 409.62,130.13 419.11,119.51 427.99,124.19 437.47,124.82 446.65,128.73 456.14,131.54 465.32,133.26 474.81,134.51 484.29,137.63 493.47,140.60 502.96,143.10 512.14,151.23 ' style='stroke-width: 2.35; stroke: #137598; stroke-linecap: butt;' />
+<polyline points='74.53,247.66 84.02,250.78 92.59,248.60 102.07,244.06 111.25,237.03 120.74,227.65 129.92,225.15 139.41,223.12 148.89,225.00 158.07,219.21 167.56,216.56 176.74,219.84 186.23,214.53 195.72,207.49 204.28,209.21 213.77,203.12 222.95,193.58 232.44,185.46 241.62,181.55 251.11,172.02 260.59,169.20 279.26,170.14 288.44,168.89 297.93,168.42 307.41,164.52 315.98,157.33 325.47,151.86 334.65,150.29 344.14,151.23 353.32,150.14 362.80,152.79 372.29,155.61 381.47,156.39 390.96,140.60 400.14,132.63 409.62,126.69 419.11,124.66 427.99,127.63 437.47,131.38 446.65,134.51 456.14,132.79 465.32,135.76 474.81,140.92 484.29,144.67 493.47,151.23 502.96,164.05 512.14,168.58 ' style='stroke-width: 2.35; stroke: #64748B; stroke-dasharray: 12.52,12.52; stroke-linecap: butt;' />
+<line x1='297.93' y1='286.73' x2='297.93' y2='80.44' style='stroke-width: 1.71; stroke: #64748B; stroke-dasharray: 2.28,6.83; stroke-linecap: butt;' />
+<text x='302.21' y='102.34' style='font-size: 8.82px; font-weight: bold;fill: #475569; font-family: "Arial";' textLength='107.88px' lengthAdjust='spacingAndGlyphs'>Periodo base (2023–2024)</text>
+</g>
+<g clip-path='url(#cpMC4wMHw1NDAuMDB8MC4wMHwzMzEuMjA=)'>
+<text x='47.27' y='280.79' text-anchor='end' style='font-size: 9.60px;fill: #4D4D4D; font-family: "Arial";' textLength='13.86px' lengthAdjust='spacingAndGlyphs'>0%</text>
+<text x='47.27' y='241.71' text-anchor='end' style='font-size: 9.60px;fill: #4D4D4D; font-family: "Arial";' textLength='21.86px' lengthAdjust='spacingAndGlyphs'>2.5%</text>
+<text x='47.27' y='202.64' text-anchor='end' style='font-size: 9.60px;fill: #4D4D4D; font-family: "Arial";' textLength='13.86px' lengthAdjust='spacingAndGlyphs'>5%</text>
+<text x='47.27' y='163.57' text-anchor='end' style='font-size: 9.60px;fill: #4D4D4D; font-family: "Arial";' textLength='21.86px' lengthAdjust='spacingAndGlyphs'>7.5%</text>
+<text x='47.27' y='124.50' text-anchor='end' style='font-size: 9.60px;fill: #4D4D4D; font-family: "Arial";' textLength='19.19px' lengthAdjust='spacingAndGlyphs'>10%</text>
+<text x='47.27' y='85.43' text-anchor='end' style='font-size: 9.60px;fill: #4D4D4D; font-family: "Arial";' textLength='27.19px' lengthAdjust='spacingAndGlyphs'>12.5%</text>
+<text x='102.07' y='298.98' text-anchor='middle' style='font-size: 9.60px;fill: #4D4D4D; font-family: "Arial";' textLength='15.98px' lengthAdjust='spacingAndGlyphs'>abr.</text>
+<text x='102.07' y='309.34' text-anchor='middle' style='font-size: 9.60px;fill: #4D4D4D; font-family: "Arial";' textLength='21.31px' lengthAdjust='spacingAndGlyphs'>2021</text>
+<text x='158.07' y='298.98' text-anchor='middle' style='font-size: 9.60px;fill: #4D4D4D; font-family: "Arial";' textLength='15.47px' lengthAdjust='spacingAndGlyphs'>oct.</text>
+<text x='158.07' y='309.34' text-anchor='middle' style='font-size: 9.60px;fill: #4D4D4D; font-family: "Arial";' textLength='21.31px' lengthAdjust='spacingAndGlyphs'>2021</text>
+<text x='213.77' y='298.98' text-anchor='middle' style='font-size: 9.60px;fill: #4D4D4D; font-family: "Arial";' textLength='15.98px' lengthAdjust='spacingAndGlyphs'>abr.</text>
+<text x='213.77' y='309.34' text-anchor='middle' style='font-size: 9.60px;fill: #4D4D4D; font-family: "Arial";' textLength='21.31px' lengthAdjust='spacingAndGlyphs'>2022</text>
+<text x='269.77' y='298.98' text-anchor='middle' style='font-size: 9.60px;fill: #4D4D4D; font-family: "Arial";' textLength='15.47px' lengthAdjust='spacingAndGlyphs'>oct.</text>
+<text x='269.77' y='309.34' text-anchor='middle' style='font-size: 9.60px;fill: #4D4D4D; font-family: "Arial";' textLength='21.31px' lengthAdjust='spacingAndGlyphs'>2022</text>
+<text x='325.47' y='298.98' text-anchor='middle' style='font-size: 9.60px;fill: #4D4D4D; font-family: "Arial";' textLength='15.98px' lengthAdjust='spacingAndGlyphs'>abr.</text>
+<text x='325.47' y='309.34' text-anchor='middle' style='font-size: 9.60px;fill: #4D4D4D; font-family: "Arial";' textLength='21.31px' lengthAdjust='spacingAndGlyphs'>2023</text>
+<text x='381.47' y='298.98' text-anchor='middle' style='font-size: 9.60px;fill: #4D4D4D; font-family: "Arial";' textLength='15.47px' lengthAdjust='spacingAndGlyphs'>oct.</text>
+<text x='381.47' y='309.34' text-anchor='middle' style='font-size: 9.60px;fill: #4D4D4D; font-family: "Arial";' textLength='21.31px' lengthAdjust='spacingAndGlyphs'>2023</text>
+<text x='437.47' y='298.98' text-anchor='middle' style='font-size: 9.60px;fill: #4D4D4D; font-family: "Arial";' textLength='15.98px' lengthAdjust='spacingAndGlyphs'>abr.</text>
+<text x='437.47' y='309.34' text-anchor='middle' style='font-size: 9.60px;fill: #4D4D4D; font-family: "Arial";' textLength='21.31px' lengthAdjust='spacingAndGlyphs'>2024</text>
+<text x='493.47' y='298.98' text-anchor='middle' style='font-size: 9.60px;fill: #4D4D4D; font-family: "Arial";' textLength='15.47px' lengthAdjust='spacingAndGlyphs'>oct.</text>
+<text x='493.47' y='309.34' text-anchor='middle' style='font-size: 9.60px;fill: #4D4D4D; font-family: "Arial";' textLength='21.31px' lengthAdjust='spacingAndGlyphs'>2024</text>
+<text transform='translate(14.57,183.58) rotate(-90)' text-anchor='middle' style='font-size: 12.00px; font-family: "Arial";' textLength='103.83px' lengthAdjust='spacingAndGlyphs'>Variación anual (%)</text>
+<line x1='178.53' y1='53.86' x2='192.35' y2='53.86' style='stroke-width: 2.35; stroke: #026937; stroke-linecap: butt;' />
+<line x1='243.98' y1='53.86' x2='257.81' y2='53.86' style='stroke-width: 2.35; stroke: #137598; stroke-linecap: butt;' />
+<line x1='328.14' y1='53.86' x2='341.96' y2='53.86' style='stroke-width: 2.35; stroke: #64748B; stroke-dasharray: 12.52,12.52; stroke-linecap: butt;' />
+<text x='200.06' y='57.30' style='font-size: 9.60px; font-family: "Arial";' textLength='36.22px' lengthAdjust='spacingAndGlyphs'>Medellín</text>
+<text x='265.51' y='57.30' style='font-size: 9.60px; font-family: "Arial";' textLength='54.92px' lengthAdjust='spacingAndGlyphs'>Bogotá, D.C.</text>
+<text x='349.67' y='57.30' style='font-size: 9.60px; font-family: "Arial";' textLength='60.20px' lengthAdjust='spacingAndGlyphs'>Total Nacional</text>
+<text x='52.65' y='31.16' style='font-size: 10.00px;fill: #475569; font-family: "Arial";' textLength='328.95px' lengthAdjust='spacingAndGlyphs'>Variación anual mensualizada (2021–2024, 47 observaciones disponibles)</text>
+<text x='52.65' y='15.29' style='font-size: 13.00px; font-weight: bold;fill: #026937; font-family: "Arial";' textLength='393.67px' lengthAdjust='spacingAndGlyphs'>5. IPC División 04 (Alojamiento): Medellín vs. Bogotá y Nacional</text>
+<text x='52.65' y='323.43' style='font-size: 8.50px;fill: #64748B; font-family: "Arial";' textLength='419.33px' lengthAdjust='spacingAndGlyphs'>Fuente: DANE (Anexo IPC por ciudades, División 04 Alojamiento, agua, electricidad, gas y otros combustibles).</text>
+</g>
+</g>
+</svg>
