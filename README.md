@@ -38,6 +38,6 @@
 - `02_fuentes_primarias/`: normativa vigente (`Ley 820 de 2003`, `Ley 675 de 2001`, `Ley 2068 de 2020`, `CGP Art. 384`, `Acuerdo 48 de 2014`), reportes verificados de entidades oficiales y gremios, y literatura académica indexada con sus transcripciones.
 - `03_datos_y_calculos/`: series limpias de DANE y Banco de la República en CSV, base estructurada de *benchmarking* internacional en JSON/CSV (`benchmarking/`), libro maestro de cálculo en Excel, scripts reproducibles en Python y R, y guía de variables ([guia_definitiva_datos_y_sheets.md](./03_datos_y_calculos/guia_definitiva_datos_y_sheets.md)).
 - `04_documento_academico/`: entregables académicos finales limpios y bibliografía en formato APA 7.
-- `05_poster_y_visuales/`: gráficas exportadas y recursos visuales para el póster académico y la sustentación.
+- `05_poster_y_visuales/`: gráficas vectoriales SVG y PNG, póster SVG corregido (`vectores_svg/poster_v2_actualizado.svg`), QR y guía técnica para la capa visual web ([guia_capa_visual_web.md](./05_poster_y_visuales/guia_capa_visual_web.md)).
 
 Las reglas operativas, de citación, manejo de contradicciones entre fuentes y control de calidad se encuentran documentadas en [AGENTS.md](./AGENTS.md).
