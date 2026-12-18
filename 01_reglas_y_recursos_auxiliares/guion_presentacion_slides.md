@@ -48,8 +48,8 @@
 
 ---
 
-### Diapositiva 5: Hallazgos Clave de Giraldo & Fonseca (2024)
-* **Encabezado:** Evidencia Causal en Medellín: *Spatial Sorting, Not Displacement*
+### Diapositiva 5: Hallazgos en Medellín — Fonseca Galvis y Giraldo Palomino (2026)
+* **Encabezado:** Evidencia Empírica en Medellín: Desplazamiento selectivo por capacidad de pago
 * **Hallazgo 1:** Las plataformas no provocaron un desplazamiento masivo indiscriminado en toda la ciudad; llegaron a comunas donde el metro cuadrado ya era el más caro de Medellín.
 * **Hallazgo 2:** La crisis de asequibilidad obedece primordialmente al estrangulamiento de la oferta física de vivienda nueva y condiciones de crédito hipotecario.
 * **Lección para el regulador:** Prohibir Airbnb no abarata los arriendos si no se agilizan los contratos y no se amplía el stock físico de vivienda.
@@ -67,6 +67,6 @@
 ---
 
 ### Diapositiva 7: Conclusiones e Implicaciones de Política
-* **1. El problema no es la plataforma:** Airbnb es una respuesta racional ante la rigidez de la oferta y la lentitud de la justicia civil en Colombia.
-* **2. Reformas institucionales requeridas:** Permitir depósitos en garantía directos y reducir los tiempos de restitución judicial para reactivar la confianza en el arriendo de largo plazo.
-* **3. Política urbana:** Flexibilizar la FPP facilitando licencias de construcción y densificación controlada en el Valle de Aburrá.
+* **1. El problema es institucional y urbano:** Los alquileres de corta estancia responden a la rigidez de la oferta, a las altas barreras de acceso al arriendo formal (que aumentan los arriendos sin contrato escrito) y a la competencia catastral entre municipios.
+* **2. Equidad bajo Rawls (provisión pública):** Implementar planes de habitabilidad digna para hogares vulnerables como **provisión pública** (distinta de un bien público puro, pues la vivienda es rival y excluible), sin recurrir a subsidios al arriendo.
+* **3. Conectividad y finanzas territoriales:** Expandir medios de transporte público integrado para habilitar nuevas zonas residenciales y fortalecer los incentivos fiscales y catastrales mediante la Ley de financiamiento para una planeación urbana ordenada.

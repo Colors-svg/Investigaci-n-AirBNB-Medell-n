@@ -13,7 +13,7 @@
 Es la investigación cuantitativa y causal más exhaustiva realizada sobre el fenómeno de Airbnb en Medellín. Los autores analizan si la entrada y expansión de las plataformas de estancias cortas generó un efecto causal de desplazamiento forzado y encarecimiento generalizado de los arriendos tradicionales en toda la ciudad.
 
 ### 2. Hallazgos Principales y Datos Empíricos
-1. **Clasificación Espacial (*Spatial Sorting*):** No encuentran evidencia de un desplazamiento generalizado en todas las comunas de Medellín. La penetración de Airbnb ocurre en áreas que ya exhibían previamente los cánones y precios por metro cuadrado más altos de la ciudad (El Poblado - Comuna 14 y Laureles - Comuna 11).
+1. **Desplazamiento selectivo por capacidad de pago:** No encuentran evidencia de un desplazamiento generalizado en todas las comunas de Medellín. La penetración de Airbnb ocurre en áreas que ya exhibían previamente los cánones y precios por metro cuadrado más altos de la ciudad (El Poblado - Comuna 14 y Laureles - Comuna 11).
 2. **Causa Estructural de Fondo:** El aumento general en el costo de los alquileres en Medellín está fundamentalmente asociado a **restricciones en la oferta de nueva vivienda** (agotamiento de suelo y normatividad del POT) y condiciones del mercado de crédito hipotecario, más que a una causalidad pura atribuible a Airbnb.
 3. **Implicación de Política:** Intervenciones públicas que prohíban o restrinjan indiscriminadamente Airbnb no abaratarán mágicamente la vivienda en Medellín si no se resuelve el cuello de botella de la oferta habitacional física.
 
@@ -33,6 +33,6 @@ Es la investigación cuantitativa y causal más exhaustiva realizada sobre el fe
 ---
 
 ### 4. Citas Clave para el Trabajo de Clase
-> *"Our findings suggest that short-term rentals do not exert a generalized causal displacement effect on long-term tenants across Medellín. Instead, platforms arrived where housing was already expensive to live, driven by spatial sorting."*
+> *"Our findings suggest that short-term rentals do not exert a generalized causal displacement effect on long-term tenants across Medellín. Instead, platforms arrived where housing was already expensive to live, driven by spatial sorting."* *(Traducción analítica: desplazamiento selectivo por capacidad de pago).*
 
 > *"The affordability crisis in Medellín's rental market is primarily tied to structural supply constraints and macroeconomic credit conditions rather than short-term rental proliferation alone."*
