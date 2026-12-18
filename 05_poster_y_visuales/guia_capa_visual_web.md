@@ -26,7 +26,11 @@ Usar un diseño sobrio tipo publicación académica (alto contraste, espacio en 
 ## 2. Fuentes de datos y activos listos para consumir
 
 1. **Benchmarking internacional (18 casos):** [`../03_datos_y_calculos/benchmarking/benchmarking.json`](../03_datos_y_calculos/benchmarking/benchmarking.json) y [`benchmarking_internacional.csv`](../03_datos_y_calculos/benchmarking/benchmarking_internacional.csv).
-2. **Series oficiales limpias (DANE, BanRep, La Lonja, ECV, RNT/POT):**
+2. **Enfoques multidimensionales sobre Airbnb (5 ejes, 11 estudios):** [`../03_datos_y_calculos/benchmarking/enfoques_multidimensionales.json`](../03_datos_y_calculos/benchmarking/enfoques_multidimensionales.json) y [`enfoques_multidimensionales.csv`](../03_datos_y_calculos/benchmarking/enfoques_multidimensionales.csv).
+3. **Subpáginas de leyes y fichas-resumen en Markdown:**
+   - `02_fuentes_primarias/normativa/ley_820_de_2003_texto_completo.md` (ley pública completa parseada) y `marco_normativo_leyes.md`.
+   - `02_fuentes_primarias/literatura_indexada/fichas_resumen/indice_fichas.json` (menú automático de las 22 fichas-resumen con encabezado YAML y enlace/DOI oficial).
+4. **Series oficiales limpias (DANE, BanRep, La Lonja, ECV, RNT/POT):**
    - `03_datos_y_calculos/series_dane_banrep/01_dane_ipc_costos_licencias.csv`
    - `03_datos_y_calculos/series_dane_banrep/02_banrep_tasas_hipotecarias.csv`
    - `03_datos_y_calculos/series_dane_banrep/03_dane_ema_ocupacion_hotelera.csv`
@@ -71,6 +75,8 @@ Usar un diseño sobrio tipo publicación académica (alto contraste, espacio en 
    - Ejecución corredor del río (`AIE MEDRío`): **`3.049` de `111.000` viviendas (`2,7 %`)** y aclaración sobre las *construcciones grises* (edificaciones densas con soluciones habitacionales deficientes).
 8. **Sección de política pública (trazabilidad estricta):**
    - Tres tarjetas derivadas directamente del análisis: (1) planes de habitabilidad digna entendidos como **provisión pública** (no bienes públicos puros, criterio de Rawls); (2) expansión de transporte público integrado para habilitar nuevas zonas residenciales; (3) Ley de financiamiento e incentivos fiscales y catastrales coordinados.
+9. **Módulo «Más allá del arriendo: 5 efectos de Airbnb» (`enfoques_multidimensionales.json`):**
+   - Selector por pestañas de las 5 dimensiones: *Sustitución hotelera y bienestar*, *Discriminación, confianza y diseño de mercado*, *Amenidades barriales y comercio local*, *Gobernanza urbana, evasión fiscal y seguridad*, y *Riqueza inmobiliaria y carteras*. Cada tarjeta enlaza a su ficha-resumen `.md` vía `ruta_ficha_md` y a su DOI oficial.
 
 ---
 
